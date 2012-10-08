@@ -6,3 +6,5 @@
 Операция: **create_table**
 
 `php console/migrate.php create_table [column:type]`
+
+Поля id, data будут созданы автоматически, их не нужно прописывать в миграции
