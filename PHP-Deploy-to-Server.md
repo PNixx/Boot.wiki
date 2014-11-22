@@ -1,14 +1,12 @@
+## Создание файла деплоя
+В корне вашего сайта ввести команду `php console/create/deploy.php production`
+
 ## Конфигурация
 
 Все инструкции для деплоя должны храниться в папке `[ROOT]/deploy/`. Имя файла должно быть частью имени класса, например `production.php`. Структура файла:
 
 	
 	class Boot_Production_Deploy extends Boot_Deploy_Abstract {
-		/**
-		 * Имя приложения для деплоя
-		 * @var string
-		 */
-		protected $application = "example.com";
 	
 		/**
 		 * Репозиторий
