@@ -1,5 +1,5 @@
 ## Создание файла деплоя
-В корне вашего сайта ввести команду `php console/create/deploy.php production`
+В корне вашего сайта на локальном компьютере ввести команду `php console/create/deploy.php production`
 
 ## Конфигурация
 
