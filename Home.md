@@ -11,3 +11,4 @@
 
 ## Модели
 * [Модели ActiveRecord](https://github.com/PNixx/Boot/wiki/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-ActiveRecord)
+* [Active Admin](https://github.com/PNixx/Boot/wiki/Active-Admin)
