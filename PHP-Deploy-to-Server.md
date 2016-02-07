@@ -36,13 +36,13 @@
 		 * Прокидывание ссылок на папки shared
 		 * @var array
 		 */
-		protected $shared_children = ["upload", "log", "public/music"];
-
-		/**
-		 * Путь до фреймворка
-		 * @var string
-		 */
-		protected $boot_path = "/home/www/Boot";
+		protected $shared_children = [
+			"vendor",
+			"log",
+			"bower_components",
+			"public/video",
+			"public/uploads"
+		];
 
 		/**
 		 * Выполнение команды после успешного деплоя
